@@ -1,0 +1,6 @@
+{
+  "name": "MailMind AI",
+  "description": "Enterprise Email-to-Workflow Automation Engine that analyzes incoming business emails and converts them into structured tasks, deadlines, priorities, and department assignments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

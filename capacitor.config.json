@@ -1,0 +1,13 @@
+{
+  "appId": "com.mailmind.ai",
+  "appName": "MailMind AI",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#F8FAFC"
+  }
+}

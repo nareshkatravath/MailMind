@@ -1,0 +1,9 @@
+{
+  "name": "MailMind AI",
+  "short_name": "MailMind",
+  "description": "Enterprise Email-to-Workflow Automation Engine",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A"
+}
